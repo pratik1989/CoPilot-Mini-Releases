@@ -3,16 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.1",
-      "date": "2026-12-26",
-      "size": 510783,
-      "sha256": "2257f679f14aa0f64eaf00564e315be04963b2f0b9eb1f81a43a3f7fe6953cc8",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.1/CoPilotMini-firmware-1.17.1.zip",
+      "version": "1.17.2",
+      "date": "2026-12-27",
+      "size": 514279,
+      "sha256": "e10bf5d7db88baa45f0c3a12bb2c96c7ab6106d73c57b8b551dacb79bcd2c43b",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.2/CoPilotMini-firmware-1.17.2.zip",
       "minAppVersion": 1,
       "notes": [
-        "Charging no longer sticks at 99 %: it reaches Fully charged when the charger stops",
-        "Smoother battery voltage that only goes down on battery",
-        "The battery level is kept when the display restarts (update, crash)"
+        "No jump when USB is unplugged: the level comes down smoothly from 100 %",
+        "Remaining runtime worked out on the display, shown as soon as it is unplugged",
+        "Time on battery and a battery log kept in the display, also while the phone is away"
       ]
     }
   ]
