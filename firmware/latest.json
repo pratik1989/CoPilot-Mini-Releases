@@ -3,15 +3,14 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.15.1",
+      "version": "1.16.0",
       "date": "2026-12-26",
-      "size": 508222,
-      "sha256": "cd0dab5e21bb8fbb6849891c5544bed516f3367a2f91b83156983783acc106c9",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.15.1/CoPilotMini-firmware-1.15.1.zip",
+      "size": 508899,
+      "sha256": "9e42c26ca6a754d9e497dcc5ea65fab8b56c7750edd5bb514b67ba00660da391",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.16.0/CoPilotMini-firmware-1.16.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "After an update the display shows the result once the phone connects: \"Updated to 1.15.1\", or \"Update undone\" if the new firmware did not start",
-        "Test release for the online update check in the app"
+        "Arrival screen: a big chequered flag, a chime and \"Arrived at destination\" for 3 s when you reach the destination"
       ]
     }
   ]
