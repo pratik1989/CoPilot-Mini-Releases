@@ -3,14 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.0",
+      "version": "1.17.1",
       "date": "2026-12-26",
-      "size": 509981,
-      "sha256": "2d9ccaa225f5288825d0354249d21b28f2290df260ad822aa28c3971c6581e8e",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.0/CoPilotMini-firmware-1.17.0.zip",
+      "size": 510783,
+      "sha256": "2257f679f14aa0f64eaf00564e315be04963b2f0b9eb1f81a43a3f7fe6953cc8",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.1/CoPilotMini-firmware-1.17.1.zip",
       "minAppVersion": 1,
       "notes": [
-        "Charging screen while switched off on USB power: a big battery with a charging animation, the percent and the time to full (nothing else runs until you switch it on)"
+        "Charging no longer sticks at 99 %: it reaches Fully charged when the charger stops",
+        "Smoother battery voltage that only goes down on battery",
+        "The battery level is kept when the display restarts (update, crash)"
       ]
     }
   ]
