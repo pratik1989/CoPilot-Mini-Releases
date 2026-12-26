@@ -1,16 +1,19 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 6,
-    "versionName": "1.1.3",
-    "date": "2026-12-26",
-    "size": 124735001,
-    "sha256": "f942c1680b3a6245d248d282af32c70b4e11b2ae12f905080b277b0bcbb0fd9a",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.3/CoPilotMini-1.1.3.apk",
+    "versionCode": 7,
+    "versionName": "1.1.4",
+    "date": "2026-12-27",
+    "size": 124883045,
+    "sha256": "59c74bf5ea72cca68016e24e435c5bc49d8a5199ca0058b11530971b61092273",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.4/CoPilotMini-1.1.4.apk",
     "minSdk": 29,
     "notes": [
-      "Arrival screen on the display (firmware 1.16.0): a big chequered flag, a chime and \"Arrived at destination\" when you reach the destination",
-      "A damaged or changed update download is thrown away with a clear message to check again"
+      "Folders in the GPX library, like Bookmarks and Saved routes, and yellow folder icons in all three",
+      "The bottom dock (Explore, Bookmarks, Routes, GPX) also shows in the libraries",
+      "Dropped-pin card shows the full place name, with Add Camera and Save below it; round close buttons on all map cards",
+      "Back on the map asks before closing the app; the background service keeps running",
+      "Settings in order of importance, and clearer Updates page colours and messages"
     ]
   }
 }
