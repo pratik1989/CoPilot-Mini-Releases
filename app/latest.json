@@ -1,16 +1,18 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 2,
-    "versionName": "1.1",
+    "versionCode": 4,
+    "versionName": "1.1.1",
     "date": "2026-12-26",
-    "size": 124955698,
-    "sha256": "7a25f6598c77956d8dd145f384a80ac6e3f1f5df250cc8bc4e372c6b680f538e",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1/CoPilotMini-1.1.apk",
+    "size": 124685849,
+    "sha256": "1a5856ca899da43def61cfeb6246437aa2aa906204c2839c9a173b9e87980bbf",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.1/CoPilotMini-1.1.1.apk",
     "minSdk": 29,
     "notes": [
-      "The app can now update itself from Settings > Updates",
-      "Test release for the app update"
+      "Checks for updates every time the app opens",
+      "Yellow dots on the menu and in Settings lead to a waiting update",
+      "Map updates: a newer country map from the CoPilot Mini map folder, with its size and a Wi-Fi tip, downloaded in the background",
+      "Map files show the date of each map"
     ]
   }
 }
