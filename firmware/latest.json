@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "firmware": [
+    {
+      "model": "model_001",
+      "version": "1.15.1",
+      "date": "2026-12-26",
+      "size": 508222,
+      "sha256": "cd0dab5e21bb8fbb6849891c5544bed516f3367a2f91b83156983783acc106c9",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.15.1/CoPilotMini-firmware-1.15.1.zip",
+      "minAppVersion": 1,
+      "notes": [
+        "After an update the display shows the result once the phone connects: \"Updated to 1.15.1\", or \"Update undone\" if the new firmware did not start",
+        "Test release for the online update check in the app"
+      ]
+    }
+  ]
+}
