@@ -3,16 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.3",
+      "version": "1.17.4",
       "date": "2026-12-27",
-      "size": 514477,
-      "sha256": "c9fa041fdd9414d582027f541af6df735de576e6e633268e0125c524476a5360",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.3/CoPilotMini-firmware-1.17.3.zip",
+      "size": 514554,
+      "sha256": "6bb0b73b2785cc67f8170573537410e0414ff03dc63b6c29136909ff7a9ccdf5",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.4/CoPilotMini-firmware-1.17.4.zip",
       "minAppVersion": 1,
       "notes": [
-        "Charging goes on from the level before USB was plugged in (no jump up)",
-        "The level is kept when the display is switched on again or restarts",
-        "Includes 1.17.2: no jump when unplugged, remaining runtime and battery log kept in the display"
+        "Brightness set by the app during the display battery test (50 %), your own brightness back after it",
+        "Your own brightness also comes back when the phone disconnects, at power-off and when you move the slider",
+        "Includes 1.17.3: charging goes on from the level before USB was plugged in"
       ]
     }
   ]
