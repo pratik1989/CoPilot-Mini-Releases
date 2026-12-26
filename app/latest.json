@@ -4,14 +4,15 @@
     "versionCode": 5,
     "versionName": "1.1.2",
     "date": "2026-12-26",
-    "size": 124735001,
-    "sha256": "bfc994d0b578615aebaa96de6a2792b4b01bfebd0dc0dcfc7b8af3e60f44187a",
+    "size": 125753762,
+    "sha256": "1b1d8024a76479a6f281daa0fdd4e270054e2f0b3bb7e1372ce1433feb616e46",
     "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.2/CoPilotMini-1.1.2.apk",
     "minSdk": 29,
     "notes": [
       "New installation: the map of your country can be downloaded straight from Map files",
       "Settings opens at the item with an update",
-      "Map files scrolls as one page and opens at the map with an update; Update sits next to the map's details"
+      "Map files scrolls as one page and opens at the map with an update; Update sits next to the map's details",
+      "New versions are seen within a minute of being published"
     ]
   }
 }
