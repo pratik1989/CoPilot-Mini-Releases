@@ -3,16 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.4",
+      "version": "1.17.5",
       "date": "2026-12-27",
-      "size": 514554,
-      "sha256": "6bb0b73b2785cc67f8170573537410e0414ff03dc63b6c29136909ff7a9ccdf5",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.4/CoPilotMini-firmware-1.17.4.zip",
+      "size": 514713,
+      "sha256": "8cbe844ebdc0994997cebacad8ecb5f721536e5d6d01e635216caa2c9fd5847b",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.5/CoPilotMini-firmware-1.17.5.zip",
       "minAppVersion": 1,
       "notes": [
-        "Brightness set by the app during the display battery test (50 %), your own brightness back after it",
-        "Your own brightness also comes back when the phone disconnects, at power-off and when you move the slider",
-        "Includes 1.17.3: charging goes on from the level before USB was plugged in"
+        "The app always gets the display battery level (it could be lost on Android 12 and older)",
+        "Includes 1.17.4: brightness set by the app during the display battery test"
       ]
     }
   ]
