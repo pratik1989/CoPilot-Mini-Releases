@@ -3,16 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.2",
+      "version": "1.17.3",
       "date": "2026-12-27",
-      "size": 514279,
-      "sha256": "e10bf5d7db88baa45f0c3a12bb2c96c7ab6106d73c57b8b551dacb79bcd2c43b",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.2/CoPilotMini-firmware-1.17.2.zip",
+      "size": 514477,
+      "sha256": "c9fa041fdd9414d582027f541af6df735de576e6e633268e0125c524476a5360",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.3/CoPilotMini-firmware-1.17.3.zip",
       "minAppVersion": 1,
       "notes": [
-        "No jump when USB is unplugged: the level comes down smoothly from 100 %",
-        "Remaining runtime worked out on the display, shown as soon as it is unplugged",
-        "Time on battery and a battery log kept in the display, also while the phone is away"
+        "Charging goes on from the level before USB was plugged in (no jump up)",
+        "The level is kept when the display is switched on again or restarts",
+        "Includes 1.17.2: no jump when unplugged, remaining runtime and battery log kept in the display"
       ]
     }
   ]
