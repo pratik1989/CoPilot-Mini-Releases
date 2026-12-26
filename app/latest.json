@@ -1,19 +1,15 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 7,
-    "versionName": "1.1.4",
+    "versionCode": 8,
+    "versionName": "1.1.5",
     "date": "2026-12-27",
-    "size": 124883045,
-    "sha256": "59c74bf5ea72cca68016e24e435c5bc49d8a5199ca0058b11530971b61092273",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.4/CoPilotMini-1.1.4.apk",
+    "size": 125014117,
+    "sha256": "7677271dbe38f6aea102d74718d361fa22ed6db7a366c9e3b2613a81fb3b425c",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.5/CoPilotMini-1.1.5.apk",
     "minSdk": 29,
     "notes": [
-      "Folders in the GPX library, like Bookmarks and Saved routes, and yellow folder icons in all three",
-      "The bottom dock (Explore, Bookmarks, Routes, GPX) also shows in the libraries",
-      "Dropped-pin card shows the full place name, with Add Camera and Save below it; round close buttons on all map cards",
-      "Back on the map asks before closing the app; the background service keeps running",
-      "Settings in order of importance, and clearer Updates page colours and messages"
+      "UI updates: four new animated introduction pages: weather on your route, speed cameras, every state you ride coloured in, and the display's 3D map, signs and arrival flag"
     ]
   }
 }
