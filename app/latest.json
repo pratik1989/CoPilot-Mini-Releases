@@ -1,18 +1,16 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 5,
-    "versionName": "1.1.2",
+    "versionCode": 6,
+    "versionName": "1.1.3",
     "date": "2026-12-26",
-    "size": 125753734,
-    "sha256": "ff57c3b8c3a70c346baf6ad224b8405ddee7b430b0ecee35fd80c251edaaeec4",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.2/CoPilotMini-1.1.2.apk",
+    "size": 124735001,
+    "sha256": "f942c1680b3a6245d248d282af32c70b4e11b2ae12f905080b277b0bcbb0fd9a",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.3/CoPilotMini-1.1.3.apk",
     "minSdk": 29,
     "notes": [
-      "New installation: the map of your country can be downloaded straight from Map files",
-      "Settings opens at the item with an update",
-      "Map files scrolls as one page and opens at the map with an update; Update sits next to the map's details",
-      "New versions are seen within a minute of being published"
+      "Arrival screen on the display (firmware 1.16.0): a big chequered flag, a chime and \"Arrived at destination\" when you reach the destination",
+      "A damaged or changed update download is thrown away with a clear message to check again"
     ]
   }
 }
