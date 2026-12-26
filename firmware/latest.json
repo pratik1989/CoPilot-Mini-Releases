@@ -3,15 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.17.5",
+      "version": "1.17.6",
       "date": "2026-12-27",
-      "size": 514713,
-      "sha256": "8cbe844ebdc0994997cebacad8ecb5f721536e5d6d01e635216caa2c9fd5847b",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.5/CoPilotMini-firmware-1.17.5.zip",
+      "size": 514740,
+      "sha256": "96a301f7741e3af698ffb4c3770b18d19d02d0073cec5825415905f3fc24fb7c",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.6/CoPilotMini-firmware-1.17.6.zip",
       "minAppVersion": 1,
       "notes": [
-        "The app always gets the display battery level (it could be lost on Android 12 and older)",
-        "Includes 1.17.4: brightness set by the app during the display battery test"
+        "The GPX / Google pill moves from the top centre to below the remaining distance",
+        "No status dot at the top of the Connected screen (it already says Connected)",
+        "Includes 1.17.5: the app always gets the display battery level"
       ]
     }
   ]
