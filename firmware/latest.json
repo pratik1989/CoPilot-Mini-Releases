@@ -3,14 +3,14 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "date": "2026-12-26",
-      "size": 508899,
-      "sha256": "9e42c26ca6a754d9e497dcc5ea65fab8b56c7750edd5bb514b67ba00660da391",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.16.0/CoPilotMini-firmware-1.16.0.zip",
+      "size": 509981,
+      "sha256": "2d9ccaa225f5288825d0354249d21b28f2290df260ad822aa28c3971c6581e8e",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.17.0/CoPilotMini-firmware-1.17.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "Arrival screen: a big chequered flag, a chime and \"Arrived at destination\" for 3 s when you reach the destination"
+        "Charging screen while switched off on USB power: a big battery with a charging animation, the percent and the time to full (nothing else runs until you switch it on)"
       ]
     }
   ]
