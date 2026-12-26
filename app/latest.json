@@ -1,15 +1,19 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 8,
-    "versionName": "1.1.5",
+    "versionCode": 9,
+    "versionName": "1.1.6",
     "date": "2026-12-27",
-    "size": 125014117,
-    "sha256": "7677271dbe38f6aea102d74718d361fa22ed6db7a366c9e3b2613a81fb3b425c",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.5/CoPilotMini-1.1.5.apk",
+    "size": 125293423,
+    "sha256": "eded1a5ec8a3e4537fe9952c5a097b936488e2683faa94ab7d81b3905488df57",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.6/CoPilotMini-1.1.6.apk",
     "minSdk": 29,
     "notes": [
-      "UI updates: four new animated introduction pages: weather on your route, speed cameras, every state you ride coloured in, and the display's 3D map, signs and arrival flag"
+      "App functions: display battery stress test: 30 minutes on the display, then the runtime on a full charge, graphs and saved tests",
+      "App functions: remaining runtime of the display battery, worked out on the display",
+      "Display functions: 50% brightness during the test; time on battery and battery log read from the display",
+      "UI updates: Black Box moved to Settings › Navigation; the debug tools need a developer PIN",
+      "Bug fixes: the Display battery page no longer stays blank or shows an old on-battery time"
     ]
   }
 }
