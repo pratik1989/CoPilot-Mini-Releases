@@ -3,17 +3,17 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.19.0",
+      "version": "1.19.1",
       "date": "2026-12-27",
-      "size": 518811,
-      "sha256": "3d5f618ffea7e49d3015540ab7f78dce8bf7f47a6f04ec93a0c95daf73c787e8",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.19.0/CoPilotMini-firmware-1.19.0.zip",
+      "size": 519138,
+      "sha256": "f5dfd619281c410c8267a81ae3ebeff8519212c8e996a4e02132a37476a1152c",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.19.1/CoPilotMini-firmware-1.19.1.zip",
       "minAppVersion": 1,
       "notes": [
-        "Turns on by itself when USB power comes on (bike ignition on)",
-        "Turns off 10 s after USB power goes away (ignition off); tap the screen to keep it on",
-        "Switched off on USB: the charging screen shows for 5 s, then goes dark; tap to see it again",
-        "The PWR button works as before at any time"
+        "Sees the USB unplug (ignition off) within about 1 s: the charging bolt goes at once",
+        "The 10 s power-off countdown starts straight away (before, it sometimes took minutes)",
+        "Turns on with USB power, off 10 s after it goes away; tap to keep it on",
+        "Switched off on USB: the charging screen shows 5 s, then goes dark; tap to see it again"
       ]
     }
   ]
