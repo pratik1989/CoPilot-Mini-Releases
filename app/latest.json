@@ -1,20 +1,19 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 10,
-    "versionName": "1.1.7",
+    "versionCode": 11,
+    "versionName": "1.1.8",
     "date": "2026-12-27",
-    "size": 125459798,
-    "sha256": "9eccbb9cbc635b6aba4ba46df10380b341147f70a7896f17b22102235a6cde0f",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.7/CoPilotMini-1.1.7.apk",
+    "size": 125475903,
+    "sha256": "6a5b788abfff5fe0a56cfceed7efefc421583f22f90019dec61d6ee94c2cf92c",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.8/CoPilotMini-1.1.8.apk",
     "minSdk": 29,
     "notes": [
       "App functions: record a ride without navigation: Record button above the voice button, pause and stop, saved in My Journey",
-      "App functions: \"Ride recording started\" pill when a recorded navigation starts",
+      "App functions: auto-pause: a recorded ride pauses when you stand still for 20 s and goes on when you ride on; \"Ride recording started\" pill when a recorded navigation starts",
       "Display functions: Record, pause and stop the ride from the display (firmware 1.18.0), and a ride summary on the display after every stop",
       "UI updates: the update pop-up shows every time the app opens, with new update icons",
-      "UI updates: round trip only on the home screen, with a loop icon and a \"Creating a round trip loop\" pop-up",
-      "UI updates: Record and voice buttons step aside for the route card and slide back in; the recording time slides out of the Record button",
+      "UI updates: round trip only on the home screen with a loop icon and pop-up; Record and voice buttons step aside for the route card; the recording time slides out of the Record button",
       "Bug fixes: the display battery stress test cannot start while the display is on USB power"
     ]
   }
