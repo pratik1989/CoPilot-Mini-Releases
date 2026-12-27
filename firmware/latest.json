@@ -3,17 +3,17 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.18.0",
+      "version": "1.19.0",
       "date": "2026-12-27",
-      "size": 518421,
-      "sha256": "1ac2c1937de0893c3f2c79c9b9b8e2f27d8c7ddabfd859fd7aeac6cd155cd829",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.18.0/CoPilotMini-firmware-1.18.0.zip",
+      "size": 518811,
+      "sha256": "3d5f618ffea7e49d3015540ab7f78dce8bf7f47a6f04ec93a0c95daf73c787e8",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.19.0/CoPilotMini-firmware-1.19.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "Record a ride from the display: a Record button below Connected (with app 1.1.7 or newer)",
-        "Pause, resume and stop the recording on the display (Stop needs a second tap)",
-        "Ride summary on the display after every stop: big distance, time, speeds, lean and climb",
-        "No more Waiting for navigation line on the Connected screen"
+        "Turns on by itself when USB power comes on (bike ignition on)",
+        "Turns off 10 s after USB power goes away (ignition off); tap the screen to keep it on",
+        "Switched off on USB: the charging screen shows for 5 s, then goes dark; tap to see it again",
+        "The PWR button works as before at any time"
       ]
     }
   ]
