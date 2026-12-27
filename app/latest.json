@@ -1,20 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 12,
-    "versionName": "1.1.9",
-    "date": "2026-12-27",
-    "size": 125475907,
-    "sha256": "f85b621f75eb38119b3c1243af1d1e6001fc3469efea8d007acc8d33163dafcd",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.9/CoPilotMini-1.1.9.apk",
+    "versionCode": 13,
+    "versionName": "1.1.10",
+    "date": "2026-12-28",
+    "size": 125642297,
+    "sha256": "b14cc9443aa6c48444d6401bce3423f54f28c4860f0080e955993bc32a568f6e",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.10/CoPilotMini-1.1.10.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: record a ride without navigation: Record button above the voice button, pause and stop, saved in My Journey",
-      "App functions: auto-pause after 20 s without riding (also right after Record) and on again when you ride; \"Ride recording started\" pill when a recorded navigation starts",
-      "Display functions: Record, pause and stop the ride from the display (firmware 1.18.0), and a ride summary on the display after every stop",
-      "UI updates: the update pop-up shows every time the app opens, with new icons, and scrolls so long notes show in full",
-      "UI updates: round trip only on the home screen with a loop icon and pop-up; Record and voice buttons step aside for the route card; the recording time slides out of the Record button",
-      "Bug fixes: the display battery stress test cannot start while the display is on USB power"
+      "App functions: import rides into My Journey from GPX files, several at once with a progress bar, in the order they were recorded and counted on My Travel Map",
+      "App functions: Where's my bike: Go there walks you back to the parked bike with offline navigation, a dotted line and a compass",
+      "App functions: the recording pill holds Pause, Stop and Auto-pause; new setting Record rides when navigation starts",
+      "Display functions: the display update pop-up on every app start, also for another display with older firmware; battery test results with the display's own runtime estimate",
+      "UI updates: pinch to zoom on My Travel Map; round parked bike button; side buttons tuck away to the right edge; Bluetooth settings button on the service status screen",
+      "Bug fixes: the Black Box records a ride with the display only when really riding, and shows App closed / App crashed for recordings without an end"
     ]
   }
 }
