@@ -1,20 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 13,
-    "versionName": "1.1.10",
+    "versionCode": 14,
+    "versionName": "1.1.11",
     "date": "2026-12-28",
-    "size": 125642297,
-    "sha256": "b14cc9443aa6c48444d6401bce3423f54f28c4860f0080e955993bc32a568f6e",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.10/CoPilotMini-1.1.10.apk",
+    "size": 125789747,
+    "sha256": "e267348dd40731979d7d6c4a6f69a278e87e917baa4fa7fb2243b2eaf0a8e877",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.11/CoPilotMini-1.1.11.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: import rides into My Journey from GPX files, several at once with a progress bar, in the order they were recorded and counted on My Travel Map",
-      "App functions: Where's my bike: Go there walks you back to the parked bike with offline navigation, a dotted line and a compass",
-      "App functions: the recording pill holds Pause, Stop and Auto-pause; new setting Record rides when navigation starts",
-      "Display functions: the display update pop-up on every app start, also for another display with older firmware; battery test results with the display's own runtime estimate",
-      "UI updates: pinch to zoom on My Travel Map; round parked bike button; side buttons tuck away to the right edge; Bluetooth settings button on the service status screen",
-      "Bug fixes: the Black Box records a ride with the display only when really riding, and shows App closed / App crashed for recordings without an end"
+      "App functions: walk to the parked bike starts at once from your blue dot, with a straight dotted line close to the bike",
+      "App functions: the parking spot keeps its height (level bar for multi-storey car parks); Save parking spot here on the bike button",
+      "App functions: steadier blue dot on the map, using all the phone's location sources",
+      "UI updates: walk to the bike shows a red / green direction arc from the phone's compass",
+      "UI updates: side buttons slide up out of an up arrow above the location button; Explore nearby never cut off; Home, Office and Layers aligned",
+      "Bug fixes: Go there in the parked bike pop-up now starts the walk"
     ]
   }
 }
