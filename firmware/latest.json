@@ -3,14 +3,14 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.21.2",
+      "version": "1.21.3",
       "date": "2026-12-30",
-      "size": 532341,
-      "sha256": "a294e22c43ea93f1988c63033e9b8da4a1d71c867de4603a559829ce199e5117",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.2/CoPilotMini-firmware-1.21.2.zip",
+      "size": 532347,
+      "sha256": "e5b0a6b8a582a535068e7c65ca4a5003d39be80d9b610fe258d98d19c91239c9",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.3/CoPilotMini-firmware-1.21.3.zip",
       "minAppVersion": 1,
       "notes": [
-        "On USB power the display shows a plug and \"USB\" instead of the battery icon, as the app does"
+        "On USB power the display shows only the plug icon, with shorter prongs"
       ]
     }
   ]
