@@ -3,16 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.20.8",
+      "version": "1.20.9",
       "date": "2026-12-30",
-      "size": 531454,
-      "sha256": "85e690d8d9fcc15c764968391e677e8ee89d26677a4e3a3d09c916a852b93dd9",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.8/CoPilotMini-firmware-1.20.8.zip",
+      "size": 531430,
+      "sha256": "d35ec14e3f73ecf541d9ab62bc69e35be3161e34279335de96f98ef51cb0584c",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.9/CoPilotMini-firmware-1.20.9.zip",
       "minAppVersion": 1,
       "notes": [
-        "Switched off with shake on: the touch screen is turned off to save power; a 1 s shake or USB power turns the display on",
-        "The battery level shows for 5 s when it switches off; nothing lights the screen while it is off",
-        "Shake the display for 1 s in any direction to turn it off, as before"
+        "Switched on by USB power and unplugged soon after: the display now turns off (before, only the second unplug did)",
+        "An unplug in the first 15 s after the start starts the 10 s power-off countdown at 15 s"
       ]
     }
   ]
