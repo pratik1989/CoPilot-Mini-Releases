@@ -3,15 +3,14 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.21.1",
+      "version": "1.21.2",
       "date": "2026-12-30",
-      "size": 532348,
-      "sha256": "94fecb0cebed39d6dd83cd959b8a2b6337f909ffd1ef7fc8d5b595567e145489",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.1/CoPilotMini-firmware-1.21.1.zip",
+      "size": 532341,
+      "sha256": "a294e22c43ea93f1988c63033e9b8da4a1d71c867de4603a559829ce199e5117",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.2/CoPilotMini-firmware-1.21.2.zip",
       "minAppVersion": 1,
       "notes": [
-        "Fix: switched off by a shake, a 1 s shake turns the display on again",
-        "While off the display checks its motion sensor and restarts it if it stops answering"
+        "On USB power the display shows a plug and \"USB\" instead of the battery icon, as the app does"
       ]
     }
   ]
