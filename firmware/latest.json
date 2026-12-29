@@ -3,16 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.21.0",
+      "version": "1.21.1",
       "date": "2026-12-30",
-      "size": 532144,
-      "sha256": "ff34edd4ea1261872b6e595a62a6324e2d4942f67b827e9f41689be68721f006",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.0/CoPilotMini-firmware-1.21.0.zip",
+      "size": 532348,
+      "sha256": "94fecb0cebed39d6dd83cd959b8a2b6337f909ffd1ef7fc8d5b595567e145489",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.1/CoPilotMini-firmware-1.21.1.zip",
       "minAppVersion": 1,
       "notes": [
-        "USB power unplugged: the display starts the 10 s power-off countdown at once, also right after it was switched on by USB",
-        "Switched off with shake on: the battery level shows for 1 s, then the screen stays dark",
-        "The battery used while switched off (standby) is measured and shown in the app under Display battery"
+        "Fix: switched off by a shake, a 1 s shake turns the display on again",
+        "While off the display checks its motion sensor and restarts it if it stops answering"
       ]
     }
   ]
