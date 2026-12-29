@@ -3,18 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.20.6",
-      "date": "2026-12-29",
-      "size": 531548,
-      "sha256": "c70c3e922b1c0729c9ecb817ea26a5a12c4d7c5f7a375d48acb46cb22d250841",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.6/CoPilotMini-firmware-1.20.6.zip",
+      "version": "1.20.7",
+      "date": "2026-12-30",
+      "size": 531497,
+      "sha256": "935ff6c46c8f16e94cf7b67a4d45d03cb3f50d9fcfdcbf2b5f01d53e1713c22a",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.7/CoPilotMini-firmware-1.20.7.zip",
       "minAppVersion": 1,
       "notes": [
-        "Shake to turn on / off: switch it on in the app (Settings > Shake to turn on / off)",
-        "Shake the display for 1 s in any direction to turn it off; a red ring shows the progress, stop to cancel",
-        "Shake it again for 1 s to turn it on (hold it still a moment after it switched off); the screen stays dark while off",
-        "Never turned off by a shake while navigating, recording, in a call or a crash alert",
-        "While off on battery it waits in a low-power standby; after 24 h or below 10 % it switches off fully (then PWR only)"
+        "Switched off with shake on: the screen shows the battery level for 5 s (and after a tap) instead of a message",
+        "Shake the display for 1 s in any direction to turn it on or off (switch it on in the app: Settings > Shake to turn on / off)"
       ]
     }
   ]
