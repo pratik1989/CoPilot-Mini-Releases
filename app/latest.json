@@ -1,20 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 15,
-    "versionName": "1.1.12",
-    "date": "2026-12-28",
-    "size": 129420544,
-    "sha256": "c52717de2d87bb48d3004095a1227ce1dd0d9054bd6317cc97d1ca49001b1e2f",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.12/CoPilotMini-1.1.12.apk",
+    "versionCode": 16,
+    "versionName": "1.1.13",
+    "date": "2026-12-29",
+    "size": 129589953,
+    "sha256": "4e3a847433f69c0c4b617d3b907e3247ee8e1f4c858b96ac40ba90811659e815",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.13/CoPilotMini-1.1.13.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: My motorcycle in Settings: nickname, brand, model and a round picture, shown on the map when you walk back to your parked bike",
-      "App functions: GPS info card on a long press of the location button (satellites, signal, sky view, compass)",
-      "App functions: parking spot also saved when a ride ends and you walk away; accurate GPS fix before routes and Find my bike",
-      "App functions: parking level bar with barometer phones, steady through weather changes; walk arrow follows the compass",
-      "UI updates: smooth .img map zooming, world borders, double-tap zoom, the map always opens at your position",
-      "UI updates: round walk dots, grey level bar on the dark map, centred recording menu, PIN dots and vibration"
+      "App functions: import Google Timeline files into My Journey, every trip on its own, and choose which kinds to import (motorcycle, car, bus, walking, flight...)",
+      "App functions: My Travel Map filters for App Journey and Google Timeline, on the main map and every state page",
+      "App functions: Show tracks draws every trip's line on the country and state maps, flights too",
+      "UI updates: Google Timeline trips show a blue label with an icon of the kind of trip; the first My Journey tile says Trips",
+      "UI updates: ride summary leaves out unknown top speed and lean; the import button's arrow now points in",
+      "Bug fixes: the filter check boxes on My Travel Map showed black"
     ]
   }
 }
