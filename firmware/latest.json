@@ -3,15 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.20.7",
+      "version": "1.20.8",
       "date": "2026-12-30",
-      "size": 531497,
-      "sha256": "935ff6c46c8f16e94cf7b67a4d45d03cb3f50d9fcfdcbf2b5f01d53e1713c22a",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.7/CoPilotMini-firmware-1.20.7.zip",
+      "size": 531454,
+      "sha256": "85e690d8d9fcc15c764968391e677e8ee89d26677a4e3a3d09c916a852b93dd9",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.8/CoPilotMini-firmware-1.20.8.zip",
       "minAppVersion": 1,
       "notes": [
-        "Switched off with shake on: the screen shows the battery level for 5 s (and after a tap) instead of a message",
-        "Shake the display for 1 s in any direction to turn it on or off (switch it on in the app: Settings > Shake to turn on / off)"
+        "Switched off with shake on: the touch screen is turned off to save power; a 1 s shake or USB power turns the display on",
+        "The battery level shows for 5 s when it switches off; nothing lights the screen while it is off",
+        "Shake the display for 1 s in any direction to turn it off, as before"
       ]
     }
   ]
