@@ -3,17 +3,17 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.19.3",
-      "date": "2026-12-28",
-      "size": 520461,
-      "sha256": "2e98092688946d3d5f857f5f09c5710b8fcc740d808ff0f03022d5ba77808389",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.19.3/CoPilotMini-firmware-1.19.3.zip",
+      "version": "1.20.0",
+      "date": "2026-12-29",
+      "size": 534163,
+      "sha256": "b555e3d0ff6719652dc81551973732852522c5a4339b388c05c08c957dcf6cec",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.0/CoPilotMini-firmware-1.20.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "Reads USB power from the optional sense wire on GPIO2: no power-off countdown with USB connected when the battery is full",
-        "Finds the wire by itself the first time USB is plugged in; displays without it work as before",
-        "Sees the USB unplug (ignition off) within about 1 s: the charging bolt goes at once",
-        "Turns on with USB power, off 10 s after it goes away; tap to keep it on"
+        "Shake to power on / off (switch it on in the app: Settings > Shake to turn on / off)",
+        "Shake up and down for 2 s to turn on, side to side for 2 s to turn off, with a progress ring",
+        "Never turned off by a shake while navigating, recording, in a call or a crash alert",
+        "Off on battery with shake on: low-power standby, battery cut after 24 h or below 10 %"
       ]
     }
   ]
