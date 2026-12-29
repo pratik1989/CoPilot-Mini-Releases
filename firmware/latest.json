@@ -3,18 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.20.1",
+      "version": "1.20.2",
       "date": "2026-12-29",
-      "size": 531285,
-      "sha256": "e8880d64f18e17e4737fb6cdfa116fd99fbc1e9048077603a2fb24dc4794e7f0",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.1/CoPilotMini-firmware-1.20.1.zip",
+      "size": 531454,
+      "sha256": "45fe722cdfb37928b00251f21fca241d18938508bc736eb5e05c4807ed714f06",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.20.2/CoPilotMini-firmware-1.20.2.zip",
       "minAppVersion": 1,
       "notes": [
-        "Shake to power on / off (switch it on in the app: Settings > Shake to turn on / off)",
-        "Shake up and down for 2 s to turn on, side to side for 2 s to turn off, with a progress ring",
-        "Never turned off by a shake while navigating, recording, in a call or a crash alert",
-        "Off on battery with shake on: low-power standby, battery cut after 24 h or below 10 %",
-        "Fixes 1.20.0, which did not start (built with the wrong board settings)"
+        "Fix: shaking up and down now switches the display on from standby (the ring filled only partly, then the screen went dark)",
+        "Shake up and down for 2 s to turn on, side to side for 2 s to turn off (switch it on in the app)"
       ]
     }
   ]
