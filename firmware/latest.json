@@ -3,15 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.21.5",
+      "version": "1.21.6",
       "date": "2026-12-30",
-      "size": 532608,
-      "sha256": "b7f15f6d8c0f9f44fd5b74fa8a465067e73a2a685991f1d80f76b79883cdd6cc",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.5/CoPilotMini-firmware-1.21.5.zip",
+      "size": 532830,
+      "sha256": "68f26cd7100509d99a7fa1928e192aa31c1450436f8b9b897a48ee9b99d00555",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.6/CoPilotMini-firmware-1.21.6.zip",
       "minAppVersion": 1,
       "notes": [
-        "A display without a battery on USB power now shows the plug icon (it read the charger's voltage as a full battery before)",
-        "The app gets \"no battery\" too and shows the plug and USB Power"
+        "A display without a battery now shows the plug on every board (learned when USB power is unplugged, or after 60 min at 4.2 V)",
+        "A battery fitted later is recognised again as soon as it charges or runs the display"
       ]
     }
   ]
