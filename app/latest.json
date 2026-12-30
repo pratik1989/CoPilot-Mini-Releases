@@ -1,19 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 17,
-    "versionName": "1.1.14",
-    "date": "2026-12-30",
-    "size": 129639717,
-    "sha256": "fdb7bdb2f9dd216230049554149c1310f7ff5e2018d573c12472d1b934f40aad",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.14/CoPilotMini-1.1.14.apk",
+    "versionCode": 18,
+    "versionName": "1.1.15",
+    "date": "2026-12-31",
+    "size": 131741434,
+    "sha256": "4a5ba0538a65aaa00201ed7b9a95f0d0646005ca052b071314f6a26685f216c8",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.15/CoPilotMini-1.1.15.apk",
     "minSdk": 29,
     "notes": [
-      "Display functions: Shake to turn on / off in Settings, CoPilot Mini display (shake the display for 1 s, firmware 1.20.0+)",
-      "Display functions: Display battery shows the battery used while the display was switched off (firmware 1.21.0+)",
-      "UI updates: a display without a battery shows a plug and USB Power on the chip, pairing card and Settings card",
-      "UI updates: shake and battery options are hidden while the display runs on USB power or has no battery",
-      "UI updates: Ride not saved closes by itself after 5 seconds, with a timer bar"
+      "App functions: Favourite bookmarks (red heart) and a Favourites pill on the map home with Go",
+      "App functions: new full-screen search page with All / Bookmarks / Recent, and Settings search",
+      "App functions: ride summary elevation chart, share ride and state map pictures, ride card menu, GPX import progress",
+      "UI updates: new look across the whole app: olive and sand colours, Inter font, white pills, rounded cards",
+      "UI updates: greeting card on the map home (funny night-ride lines after 8 PM); display chip shows its dot only",
+      "Bug fixes: display battery always shows a level; the app reconnects when battery reports stop"
     ]
   }
 }
