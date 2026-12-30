@@ -1,20 +1,19 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 16,
-    "versionName": "1.1.13",
-    "date": "2026-12-29",
-    "size": 129589953,
-    "sha256": "4e3a847433f69c0c4b617d3b907e3247ee8e1f4c858b96ac40ba90811659e815",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.13/CoPilotMini-1.1.13.apk",
+    "versionCode": 17,
+    "versionName": "1.1.14",
+    "date": "2026-12-30",
+    "size": 129639717,
+    "sha256": "fdb7bdb2f9dd216230049554149c1310f7ff5e2018d573c12472d1b934f40aad",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.14/CoPilotMini-1.1.14.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: import Google Timeline files into My Journey, every trip on its own, and choose which kinds to import (motorcycle, car, bus, walking, flight...)",
-      "App functions: My Travel Map filters for App Journey and Google Timeline, on the main map and every state page",
-      "App functions: Show tracks draws every trip's line on the country and state maps, flights too",
-      "UI updates: Google Timeline trips show a blue label with an icon of the kind of trip; the first My Journey tile says Trips",
-      "UI updates: ride summary leaves out unknown top speed and lean; the import button's arrow now points in",
-      "Bug fixes: the filter check boxes on My Travel Map showed black"
+      "Display functions: Shake to turn on / off in Settings, CoPilot Mini display (shake the display for 1 s, firmware 1.20.0+)",
+      "Display functions: Display battery shows the battery used while the display was switched off (firmware 1.21.0+)",
+      "UI updates: a display without a battery shows a plug and USB Power on the chip, pairing card and Settings card",
+      "UI updates: shake and battery options are hidden while the display runs on USB power or has no battery",
+      "UI updates: Ride not saved closes by itself after 5 seconds, with a timer bar"
     ]
   }
 }
