@@ -3,15 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.22.0",
-      "date": "2027-01-01",
-      "size": 535247,
-      "sha256": "cf8c5f3d4b0abeb3aea42527adea4958fcf916f88d86fef9ea34a96c98c9229f",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.22.0/CoPilotMini-firmware-1.22.0.zip",
+      "version": "1.23.0",
+      "date": "2027-01-02",
+      "size": 536746,
+      "sha256": "3c6732d892c3295132ed48b436d2b018cad3161e01f63666bbd35def958320da",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.23.0/CoPilotMini-firmware-1.23.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "Real lean angle to the left or right from the display's gyro and accelerometer, recorded in rides and the Black Box by the app",
-        "Crash detection works as before"
+        "Speed camera warnings: a card with the limit and the distance counting down, at the top of the screen",
+        "Beeps get faster as a speed camera nears and stop once it is passed; higher beeps and a red card over the limit",
+        "Speed cameras are drawn on the display's map"
       ]
     }
   ]
