@@ -3,15 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.21.6",
-      "date": "2026-12-30",
-      "size": 532830,
-      "sha256": "68f26cd7100509d99a7fa1928e192aa31c1450436f8b9b897a48ee9b99d00555",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.21.6/CoPilotMini-firmware-1.21.6.zip",
+      "version": "1.22.0",
+      "date": "2027-01-01",
+      "size": 535247,
+      "sha256": "cf8c5f3d4b0abeb3aea42527adea4958fcf916f88d86fef9ea34a96c98c9229f",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.22.0/CoPilotMini-firmware-1.22.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "A display without a battery now shows the plug on every board (learned when USB power is unplugged, or after 60 min at 4.2 V)",
-        "A battery fitted later is recognised again as soon as it charges or runs the display"
+        "Real lean angle to the left or right from the display's gyro and accelerometer, recorded in rides and the Black Box by the app",
+        "Crash detection works as before"
       ]
     }
   ]
