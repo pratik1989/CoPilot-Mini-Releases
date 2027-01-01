@@ -1,20 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 18,
-    "versionName": "1.1.15",
-    "date": "2026-12-31",
-    "size": 131741434,
-    "sha256": "4a5ba0538a65aaa00201ed7b9a95f0d0646005ca052b071314f6a26685f216c8",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.15/CoPilotMini-1.1.15.apk",
+    "versionCode": 19,
+    "versionName": "1.1.16",
+    "date": "2027-01-01",
+    "size": 133056331,
+    "sha256": "e208d36a9679ae18ed085849aad037c149b1731cc3a4898314563691d3ebe9f2",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.16/CoPilotMini-1.1.16.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: Favourite bookmarks (red heart) and a Favourites pill on the map home with Go",
-      "App functions: new full-screen search page with All / Bookmarks / Recent, and Settings search",
-      "App functions: ride summary elevation chart, share ride and state map pictures, ride card menu, GPX import progress",
-      "UI updates: new look across the whole app: olive and sand colours, Inter font, white pills, rounded cards",
-      "UI updates: greeting card on the map home (funny night-ride lines after 8 PM); display chip shows its dot only",
-      "Bug fixes: display battery always shows a level; the app reconnects when battery reports stop"
+      "App functions: My Garage with several motorcycles, fuel log per motorcycle with charts",
+      "App functions: My Journey stars, merges and ride maps; Explore nearby attractions; voice search",
+      "App functions: Black Box sharing and ride simulation, records every event of a ride",
+      "Display functions: forks only at a real Y, no fork or turn prompts on bends and hairpins",
+      "UI updates: landscape layouts, full-screen search page, blue disc under the arrow",
+      "Bug fixes: the arrow always follows the GPS; U-turn only when going back"
     ]
   }
 }
