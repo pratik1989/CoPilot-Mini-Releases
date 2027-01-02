@@ -3,14 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.24.2",
+      "version": "1.24.3",
       "date": "2027-01-02",
-      "size": 544184,
-      "sha256": "ae969a2c26e5344d66a0b8e2fca3ab3d230dae7e480f9270f5cd932291f36e86",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.2/CoPilotMini-firmware-1.24.2.zip",
+      "size": 544350,
+      "sha256": "dbd30012a2fec42679b83d86f6eed47d94b027ffab3d947578317c48d720dcdb",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.3/CoPilotMini-firmware-1.24.3.zip",
       "minAppVersion": 1,
       "notes": [
-        "Fix: the Connected screen showed the same phone twice; it now shows each connected phone once"
+        "Demo mode in the display's Settings (swipe left, tap the gear)",
+        "Hold the screen for 3 seconds to end the demo (the same countdown ring as End navigation)"
       ]
     }
   ]
