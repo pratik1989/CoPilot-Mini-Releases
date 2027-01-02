@@ -3,15 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.24.3",
+      "version": "1.24.4",
       "date": "2027-01-02",
-      "size": 544350,
-      "sha256": "dbd30012a2fec42679b83d86f6eed47d94b027ffab3d947578317c48d720dcdb",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.3/CoPilotMini-firmware-1.24.3.zip",
+      "size": 544482,
+      "sha256": "21250e243df654dd22c73906972881a6b2c15f3c706d21ab91d652b3c3a445bb",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.4/CoPilotMini-firmware-1.24.4.zip",
       "minAppVersion": 1,
       "notes": [
-        "Demo mode in the display's Settings (swipe left, tap the gear)",
-        "Hold the screen for 3 seconds to end the demo (the same countdown ring as End navigation)"
+        "Demo mode starts with a new speed camera scene: the warning card counting down, faster beeps and Slow down",
+        "Demo call cards show the number +91 9876543210"
       ]
     }
   ]
