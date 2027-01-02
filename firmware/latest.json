@@ -3,16 +3,16 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.23.0",
+      "version": "1.24.0",
       "date": "2027-01-02",
-      "size": 536746,
-      "sha256": "3c6732d892c3295132ed48b436d2b018cad3161e01f63666bbd35def958320da",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.23.0/CoPilotMini-firmware-1.23.0.zip",
+      "size": 543801,
+      "sha256": "0c538c53b6d1e739d23ba7b956e4723f51f488a4c7e02db4f2cae873cd2fd09c",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.0/CoPilotMini-firmware-1.24.0.zip",
       "minAppVersion": 1,
       "notes": [
-        "Speed camera warnings: a card with the limit and the distance counting down, at the top of the screen",
-        "Beeps get faster as a speed camera nears and stop once it is passed; higher beeps and a red card over the limit",
-        "Speed cameras are drawn on the display's map"
+        "Swipe from right to left for Settings: a big gear, tap it to open",
+        "Map style Day or Night right on the display",
+        "Forget pairing on the display, locked with your Black Box PIN (the BOOT button no longer forgets)"
       ]
     }
   ]
