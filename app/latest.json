@@ -1,20 +1,20 @@
 {
   "format": 1,
   "app": {
-    "versionCode": 19,
-    "versionName": "1.1.16",
-    "date": "2027-01-01",
-    "size": 133056331,
-    "sha256": "e208d36a9679ae18ed085849aad037c149b1731cc3a4898314563691d3ebe9f2",
-    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.16/CoPilotMini-1.1.16.apk",
+    "versionCode": 20,
+    "versionName": "1.1.17",
+    "date": "2027-01-02",
+    "size": 133358887,
+    "sha256": "66b4574856f1fd5b34fb1629105ee2f53741561d64b35e4a8ece61402ba2b8e6",
+    "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/app-1.1.17/CoPilotMini-1.1.17.apk",
     "minSdk": 29,
     "notes": [
-      "App functions: My Garage with several motorcycles, fuel log per motorcycle with charts",
-      "App functions: My Journey stars, merges and ride maps; Explore nearby attractions; voice search",
-      "App functions: Black Box sharing and ride simulation, records every event of a ride",
-      "Display functions: forks only at a real Y, no fork or turn prompts on bends and hairpins",
-      "UI updates: landscape layouts, full-screen search page, blue disc under the arrow",
-      "Bug fixes: the arrow always follows the GPS; U-turn only when going back"
+      "App functions: speed camera warnings whenever you ride, earlier the faster you go, with voice, beeps and a map card",
+      "App functions: mark cameras from the home screen (both sides of a divided road, 70 km/h by default), export them for OpenStreetMap (JOSM)",
+      "App functions: speed camera info card with map; deleted cameras go to the Trash bin; Live Update on the lock screen",
+      "Display functions: speed camera card, beeps and cameras on the display's map (firmware 1.23.0)",
+      "UI updates: current speed on the home screen, Settings rearranged, Live Update in the app's look",
+      "Bug fixes: speed camera list text no longer cut at the corners"
     ]
   }
 }
