@@ -3,15 +3,14 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.24.5",
+      "version": "1.24.6",
       "date": "2027-01-02",
-      "size": 544833,
-      "sha256": "f706195b9e10ee29a2e6bc211dd496a213bbbad58b6e27e86262fd7e436249bb",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.5/CoPilotMini-firmware-1.24.5.zip",
+      "size": 544972,
+      "sha256": "d135b7c93fb732b6b71a2cb87bb931b1310e31cea6691339afb833a8f22266a6",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.6/CoPilotMini-firmware-1.24.6.zip",
       "minAppVersion": 1,
       "notes": [
-        "Demo speed camera scene in the 3D view, with the camera sign on the road ahead",
-        "The camera warning and its beeps start 3 seconds into the scene"
+        "New: the app's Show power status setting hides or shows the battery / plug icon on the display"
       ]
     }
   ]
