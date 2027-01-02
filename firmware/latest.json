@@ -3,15 +3,15 @@
   "firmware": [
     {
       "model": "model_001",
-      "version": "1.24.4",
+      "version": "1.24.5",
       "date": "2027-01-02",
-      "size": 544482,
-      "sha256": "21250e243df654dd22c73906972881a6b2c15f3c706d21ab91d652b3c3a445bb",
-      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.4/CoPilotMini-firmware-1.24.4.zip",
+      "size": 544833,
+      "sha256": "f706195b9e10ee29a2e6bc211dd496a213bbbad58b6e27e86262fd7e436249bb",
+      "url": "https://github.com/pratik1989/CoPilot-Mini-Releases/releases/download/fw-1.24.5/CoPilotMini-firmware-1.24.5.zip",
       "minAppVersion": 1,
       "notes": [
-        "Demo mode starts with a new speed camera scene: the warning card counting down, faster beeps and Slow down",
-        "Demo call cards show the number +91 9876543210"
+        "Demo speed camera scene in the 3D view, with the camera sign on the road ahead",
+        "The camera warning and its beeps start 3 seconds into the scene"
       ]
     }
   ]
